@@ -1,12 +1,16 @@
 // Initialize Firebase
 const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_AUTH_DOMAIN",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_STORAGE_BUCKET",
-    messagingSenderId: "YOUR_SENDER_ID",
-    appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyANeL47cu_UUipdBLWOYAICgjnVIrwCDfk",
+  authDomain: "web-listahannganimemanga.firebaseapp.com",
+  databaseURL: "https://web-listahannganimemanga-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "web-listahannganimemanga",
+  storageBucket: "web-listahannganimemanga.firebasestorage.app",
+  messagingSenderId: "491630778033",
+  appId: "1:491630778033:web:6b31aee3ee7fec78b3f490",
+  measurementId: "G-NXTXXVTMLV"
+
 };
+
 
 firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
@@ -275,4 +279,5 @@ window.addEventListener('click', (e) => {
         videoModal.style.display = 'none';
         document.getElementById('videoContainer').innerHTML = '';
     }
+
 });
